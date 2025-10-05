@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KnowledgeScout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <div class="container">
+        <img src= "image.png" alt="KnowledgeScout Icon" class="app-icon">
+        <h1>🧠KnowledgeScout</h1>
+        
+        <p class="instruction-text">
+            <span>📚Paste your knowledge text below</span> to create a custom source of information.
+        </p>
+        <textarea id="knowledge-input" placeholder="Paste any text here. For example: The sky is blue. The grass is green."></textarea>
+        
+        <p class="instruction-text">
+            <span>Now, ask a question❓</span> based on the text you provided.
+        </p>
+        <textarea id="question-input" placeholder="e.g., what color is the sky?"></textarea>
+        
+        <div class="button-container">
+            <button id="ask-button">Ask</button>
+            <button id="clear-button" class="btn-secondary">Clear All</button>
+        </div>
+        
+        <div class="answer-box">
+            <h2>Answer:</h2>
+            <p id="answer-output">Your answer will appear here...</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html> 
